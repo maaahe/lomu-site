@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /signup
+
+Host: https://lomu.fm/
+Sitemap: https://lomu.fm/sitemap.xml
